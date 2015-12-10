@@ -6,6 +6,7 @@
 * 	**Parameters**:
 	* 	**id** (optional) - a tag id
 * 	**Returns**:
+
 	```javascript
 	[
 		{
@@ -17,9 +18,11 @@
 		...
 	]
 	```
+
 * 	**Example**:
 	* **Request**: `GET from '/bookmarks?action=index&id=3'`
 	* **Response**:
+
 	```javascript
 	[
 		{
@@ -45,9 +48,11 @@
 	* 	**url** - url for the bookmark
 	* 	**tags** -  array of tag ids
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/bookmarks?action=update&name=bookmarks%20api&url=https%3A%2F%2Fgithub.com%2Fhillam%2Fbookmarks%2Fwiki%2FAPI'`
 	* **Response**:
@@ -64,12 +69,15 @@
 	* 	**url** (optional) - url for the bookmark
 	* 	**tags** (optional) -  array of tag ids
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/bookmarks?action=update&name=bookmarks%20api&url=https%3A%2F%2Fgithub.com%2Fhillam%2Fbookmarks%2Fwiki%2FAPI'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -80,12 +88,15 @@
 * 	**Parameters**:
 	* 	**id**
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/bookmarks?action=delete&id=2'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -97,15 +108,18 @@
 * 	**Method**: GET
 * 	**Parameters**: none
 * 	**Returns**:
+
 	```javascript
 	[
 		{"name":"","id":""},
 		...
 	]
 	```
+
 * 	**Example**:
 	* **Request**: `GET from '/tags?action=index'`
 	* **Response**:
+
 	```javascript
 	[
 		{"name":"news","id":"2"},
@@ -119,12 +133,15 @@
 * 	**Parameters**:
 	* **name** - name of the tag
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/tags?action=create&name=news'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -136,12 +153,15 @@
 	* **id** (required)
 	* **name** - new name for the tag
 *	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/tags?action=update&id=2&name=newname'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -152,12 +172,15 @@
 * 	**Parameters**:
 	* **id** (required)
 *	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/tags?action=delete&id=2'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -169,12 +192,15 @@
 *	**Method**: GET
 * 	**Parameters**: none
 * 	**Returns**:
+
 	```javascript
 	[{"id":"","username":""}, ...]
 	```
+
 * 	**Example**:
 	* **Request**: `GET from '/users?action=index'`
 	* **Response**:
+
 	```javascript
 	[
 		{"id":"1","username":"austin"},
@@ -189,12 +215,15 @@
 	* **username**
 	* **password** - will be encoded
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/users?action=create&username=austin&password=12345'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -208,6 +237,7 @@
 * 	**Example**:
 	* **Request**: `POST to '/users?action=login&username=austin&password=12345'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -217,12 +247,15 @@
 *	**Method**: POST
 * 	**Parameters**: none
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/users?action=logout'`
 	* **Response**:
+
 	```javascript
 	{"status":"success"}
 	```
@@ -232,12 +265,15 @@
 *	**Method**: POST
 * 	**Parameters**: none
 * 	**Returns**:
+
 	```javascript
 	{"status":"success"} // or "failure"
 	```
+
 * 	**Example**:
 	* **Request**: `POST to '/users?action=logout'`
 	* **Response**:
+	
 	```javascript
 	{"status":"success"}
 	```
