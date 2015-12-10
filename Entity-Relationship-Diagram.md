@@ -1,0 +1,1 @@
+![Entity Relationship Diagram](https://github.com/hillam/bookmarks/blob/master/bookmarks_erd.png?raw=true)
